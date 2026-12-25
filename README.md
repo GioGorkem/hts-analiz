@@ -160,6 +160,20 @@ python -m unittest discover -s tests -v
 
 ---
 
+## Roadmap
+
+Development is focused on making **HTS Analiz** a transparent, auditable alternative to closed-source forensic tools, with particular emphasis on geospatial accuracy and reusable Python building blocks:
+
+- [ ] **Directional Cell-Tower Sector & Azimuth Coverage Cones:** Model directional antenna azimuths, beamwidths, and cell types (macro/micro/indoor) instead of circular radius rings in both `.kmz` and interactive `.html` maps.
+- [ ] **Synchronized Multi-Target Route Playback & Convoy Detection:** Chronological movement animation (`<gx:Track>` in Google Earth + timeline scrubber in Leaflet), inter-city transition logs, convoy/co-travel detection across correlated tower sequences, and impossible-travel / tower ping-pong / communication blackout anomaly alerts.
+- [ ] **Incident-Scene Geofence Analysis:** Pre-event, during-event, and post-event spatial queries around custom polygons or coordinates to identify devices entering/exiting a target area.
+- [ ] **Auditable Probable-User Correlation & Court-Ready Export:** Transparent, mathematically documented scoring across shared IMEIs, synchronized movement, and contact overlaps, plus direct PDF, DOCX, and UYAP (`.udf`) report generation with embedded maps and tables.
+- [ ] **Standalone PyPI Extraction & International CDR Adapters:** Publish `fast_xlsx` (stdlib streaming OOXML writer) and `resilient_reader` (read-only malformed spreadsheet/ZIP salvager) as standalone PyPI packages with property-based fuzz tests, and add configurable schema profiles beyond Turkish BTK exports.
+
+See open [GitHub Issues](https://github.com/GioGorkem/hts-analiz/issues) for technical specs and progress.
+
+---
+
 ## Privacy, Evidence Integrity & Legal Notice
 
 - **Zero Personal Data in Repository:** This repository contains **only source code, documentation, and synthetic unit tests**. No real CDR/HTS datasets, phone numbers, national IDs, or case reports are ever stored or tracked here.
