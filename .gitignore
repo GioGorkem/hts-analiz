@@ -1,0 +1,68 @@
+# ==============================================================================
+# HTS Analiz — Strict .gitignore (Privacy, Evidence Protection & Build Hygiene)
+# ==============================================================================
+# NEVER commit real HTS/CDR datasets, generated reports, Nufus PDFs, or binaries.
+
+# Forensic Input Data & Generated Reports (CRITICAL: PII / Case Evidence)
+*.xlsx
+*.xls
+*.xlsm
+*.xlsb
+*.csv
+*.tsv
+*.pdf
+*.kmz
+*.kml
+*.html
+*.htm
+*.zip
+*.rar
+*.7z
+
+# Executables, Installers & Hot-Patch Packages (Distribute via GitHub Releases)
+*.exe
+*.dll
+*.msi
+*.htspatch
+build/
+dist/
+updates/
+
+# Runtime Logs & Temporary Office Lock Files
+*.log
+hts_crash.log
+~$*
+
+# Local Scratch & Internal Audit Reports
+TEST_EVALUATION_REPORT*.md
+Ornek_*
+*.gs
+*.local.*
+
+# Python Caches & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Secrets & Environment Files
+.env
+.env.*
+*.pem
+*.key
+
+# IDE & OS Artifacts
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
